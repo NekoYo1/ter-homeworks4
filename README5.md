@@ -18,6 +18,8 @@
 
 ### Задание 3
 
+https://github.com/NekoYo1/ter-homeworks4/pull/1
+
 ![Название скриншота 2](img/task3.png)
 ![Название скриншота 2](img/task3.1.png)
 

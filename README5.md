@@ -27,7 +27,7 @@ https://github.com/NekoYo1/ter-homeworks4/pull/1
 
 ### Задание 4
 
-![Название скриншота 2](img/task4.png)
-![Название скриншота 2](img/task4.1.png)
-![Название скриншота 2](img/task4.2.png)
-![Название скриншота 2](img/task4.3.png)
+![Название скриншота 2](img2/task4.png)
+![Название скриншота 2](img2/task4.1.png)
+![Название скриншота 2](img2/task4.2.png)
+![Название скриншота 2](img2/task4.3.png)

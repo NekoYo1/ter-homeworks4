@@ -13,8 +13,7 @@ data "template_file" "cloudinit" {
 }
 
 module "marketing_vm" {
-  source = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
-
+	source = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=0f41ce711a18cd1a0cb037f21ab3c4acc9257c88"
   providers = {
     yandex = yandex
   }
@@ -26,7 +25,7 @@ module "marketing_vm" {
   instance_name  = "marketing-vm"
   instance_count = 1
   image_family   = var.image_family
-  public_ip      = true
+  public_ip      = false
 
   preemptible = true
 
@@ -41,8 +40,7 @@ module "marketing_vm" {
 }
 
 module "analytics_vm" {
-  source = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=main"
-
+	source = "git::https://github.com/udjin10/yandex_compute_instance.git?ref=0f41ce711a18cd1a0cb037f21ab3c4acc9257c88"
   providers = {
     yandex = yandex
   }
@@ -54,7 +52,7 @@ module "analytics_vm" {
   instance_name  = "analytics-vm"
   instance_count = 1
   image_family   = var.image_family
-  public_ip      = true
+  public_ip      = false
 
   preemptible = true
 

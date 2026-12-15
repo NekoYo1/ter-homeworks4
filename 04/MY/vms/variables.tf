@@ -34,3 +34,25 @@ variable "subnet_a_cidr" {
   type    = string
   default = "10.0.1.0/24"
 }
+
+variable "ip_address" {
+  type        = string
+  description = "ip-адрес"
+
+  validation {
+    condition     = can(cidrhost("${var.ip_address}/32", 0))
+    error_message = "Значение должно быть корректным IP-адресом."
+  }
+}
+
+variable "ip_list" {
+  type        = list(string)
+  description = "список ip-адресов"
+
+  validation {
+    condition = alltrue([
+      for ip in var.ip_list : can(cidrhost("${ip}/32", 0))
+    ])
+    error_message = "Все элементы списка должны быть корректными IP-адресами."
+  }
+}
